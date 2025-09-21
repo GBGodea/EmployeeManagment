@@ -1,0 +1,11 @@
+D:\EmployeeManager\EmployeeManager\obj\Debug\EmployeeManager.csproj.AssemblyReference.cache
+D:\EmployeeManager\EmployeeManager\obj\Debug\EmployeeManager.Forms.MainForm.resources
+D:\EmployeeManager\EmployeeManager\obj\Debug\EmployeeManager.Forms.ConnectionForm.resources
+D:\EmployeeManager\EmployeeManager\obj\Debug\EmployeeManager.Properties.Resources.resources
+D:\EmployeeManager\EmployeeManager\obj\Debug\EmployeeManager.csproj.GenerateResource.cache
+D:\EmployeeManager\EmployeeManager\obj\Debug\EmployeeManager.csproj.CoreCompileInputs.cache
+D:\EmployeeManager\EmployeeManager\bin\Debug\EmployeeManager.exe.config
+D:\EmployeeManager\EmployeeManager\bin\Debug\EmployeeManager.exe
+D:\EmployeeManager\EmployeeManager\bin\Debug\EmployeeManager.pdb
+D:\EmployeeManager\EmployeeManager\obj\Debug\EmployeeManager.exe
+D:\EmployeeManager\EmployeeManager\obj\Debug\EmployeeManager.pdb
